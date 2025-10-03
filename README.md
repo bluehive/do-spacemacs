@@ -1,1 +1,1 @@
-# do-spacemacs
+# dot-spacemacs
